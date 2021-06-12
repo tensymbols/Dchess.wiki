@@ -1,1 +1,2 @@
-My implementation of game of chess. C++ SDL2![](https://imgur.com/LIH34vJ)
+My implementation of game of chess. C++ SDL2
+![im](https://imgur.com/a/X0Ir3wr)
